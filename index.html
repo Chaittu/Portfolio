@@ -265,6 +265,18 @@ deployment processes.</li>
   background: #eef6ff;
   box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
 }
+/* Scroll Progress Bar Styles */
+#scrollBar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 5px;
+  background-color: #3498db; /* Change color as you like */
+  z-index: 9999;
+  transition: width 0.1s ease;
+}
+
 
 /* Responsive Fix */
 @media (max-width: 600px) {
@@ -333,5 +345,8 @@ deployment processes.</li>
 
         <!--===== MAIN JS =====-->
         <script src="assets/js/main.js"></script>
+        <!-- Scroll Progress Bar -->
+        <div id="scrollBar"></div>
+
     </body>
 </html>
